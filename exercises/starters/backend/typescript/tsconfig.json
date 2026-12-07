@@ -1,0 +1,13 @@
+{
+  // Editor settings only: Node runs the .ts files directly (no build step).
+  "compilerOptions": {
+    "target": "es2023",
+    "module": "nodenext",
+    "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    "noEmit": true,
+    "strict": true
+  },
+  "include": ["src", "test"]
+}

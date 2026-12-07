@@ -1,0 +1,14 @@
+{
+  "name": "order-audit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "start": "node src/server.ts",
+    "test": "node --test test/audit.test.ts"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

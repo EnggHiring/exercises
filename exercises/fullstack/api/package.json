@@ -1,0 +1,12 @@
+{
+  "name": "order-desk-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "start": "node src/server.ts --db ../data/store.db --port 8080",
+    "start:flaky": "node src/server.ts --db ../data/store.db --port 8080 --delay 1500 --fail-rate 0.3",
+    "test": "node --test test/*.test.ts"
+  }
+}

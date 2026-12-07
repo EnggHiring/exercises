@@ -1,0 +1,11 @@
+{
+  "name": "order-events",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "start": "node src/processor.ts ../data/events/order_events.jsonl --out ../findings.json",
+    "test": "node --test test/processor.test.ts"
+  }
+}
